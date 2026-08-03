@@ -131,79 +131,44 @@ p{
 
 }
 
-/* ===========================
-   Navbar
-=========================== */
-
-nav{
-
-    display:flex;
-
-    justify-content:space-between;
-
-    align-items:center;
-
-    position:fixed;
-
-    top:20px;
-
-    left:50%;
-
-    transform:translateX(-50%);
-
-    width:90%;
-
-    max-width:1200px;
-
-    padding:18px 40px;
-
-    background:rgba(255,255,255,.75);
-
-    backdrop-filter:blur(15px);
-
-    border-radius:18px;
-
-    box-shadow:0 15px 40px rgba(0,0,0,.08);
-
-    z-index:1000;
-
-}
-/* ===========================
-   Navbar
-=========================== */
-
-nav h2{
-    color:#5c511f;
+/* Hamburger button */
+.menu-toggle {
+    display: none;
+    font-size: 32px;
+    cursor: pointer;
+    color: #5c511f;
 }
 
-nav ul{
+/* Mobile */
+@media (max-width: 768px) {
 
-    display:flex;
+    nav {
+        padding: 18px 25px;
+    }
 
-    gap:35px;
+    .menu-toggle {
+        display: block;
+    }
 
-    list-style:none;
+    nav ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 90px;
+        left: 0;
+        width: 100%;
+        background: rgba(255,255,255,.97);
+        backdrop-filter: blur(15px);
+        border-radius: 0 0 18px 18px;
+        padding: 20px 0;
+        gap: 20px;
+        text-align: center;
+    }
 
+    nav ul.active {
+        display: flex;
+    }
 }
-
-nav a{
-
-    color:#444;
-
-    text-decoration:none;
-
-    font-size:18px;
-
-    transition:.3s;
-
-}
-
-nav a:hover{
-
-    color:#5c491f;
-
-}
-
 /* ===========================
    Home Hero
 =========================== */
