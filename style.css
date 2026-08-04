@@ -1557,7 +1557,8 @@ details[open] summary::before{
 
     max-width:900px;
     margin:70px auto;
-    padding:20px;
+    padding:16px;
+    line-height: 1.8;
 
 }
 
@@ -1636,7 +1637,38 @@ details[open] summary::before{
     line-height: 1.8;
     color: #555;
 }
+@media (max-width: 768px) {
 
+    .prophet-page{
+        margin: 30px auto;
+        padding: 12px;
+    }
+
+    .prophet-container{
+        padding: 20px;
+        border-radius: 16px;
+    }
+
+    .prophet-container h1{
+        font-size: 1.8rem;
+    }
+
+    .prophet-story p{
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .prophet-subtitle{
+        margin-bottom: 25px;
+    }
+
+    .prophet-about,
+    .prophet-story,
+    .prophet-taddabur{
+        margin-top: 30px;
+    }
+
+}
 .back-button{
     display:inline-flex;
     align-items:center;
@@ -1713,3 +1745,4 @@ details[open] summary::before{
 .about-footer p{
     margin:0;
 }
+
