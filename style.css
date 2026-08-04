@@ -1757,8 +1757,19 @@ details[open] summary::before{
 }
 
 #nav-links{
-    background: #cfc5a7;
+    background: #c4b790;
     border-radius: 18px;
     box-shadow: 0 12px 30px rgba(0,0,0,0.08);
     padding: 15px 0;
+}
+
+nav a {
+    color: #8A6A3D;
+    text-decoration: none;   /* Removes the underline */
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #B58B4A;
 }
