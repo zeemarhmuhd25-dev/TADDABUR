@@ -1756,3 +1756,9 @@ details[open] summary::before{
     margin:0;
 }
 
+#nav-links{
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    padding: 15px 0;
+}
